@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "DS1337S_") (type "KiCad") (uri "${KIPRJMOD}/customsss/DS1337S_/DS1337S_.kicad_sym") (options "") (descr "") (disabled))
+	(lib (name "dd") (type "KiCad") (uri "${KIPRJMOD}/customsss/DS1337S_/DS1337S_.kicad_sym") (options "") (descr ""))
+	(lib (name "ATMEGA328P-AN") (type "KiCad") (uri "${KIPRJMOD}/customsss/ATMEGA328PSYMBOL/ATMEGA328P-AN.kicad_sym") (options "") (descr ""))
+)

@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "DS1337S_ (1)") (type "KiCad") (uri "${KIPRJMOD}/customsss/DS1337S_ (1)") (options "") (descr ""))
+	(lib (name "ATMEGA328PFOOTPRINT") (type "KiCad") (uri "${KIPRJMOD}/customsss/ATMEGA328PFOOTPRINT") (options "") (descr ""))
+)
